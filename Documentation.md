@@ -29,7 +29,9 @@ Other options are clear.
 
 ***
                                                
-**In the Style tab:**                             
+**In the Style tab:**                        
+
+**UPDATE:** float option has been removed because of some problems.                                      
                       
 ![](https://github.com/mostafa272/Awesome-Portfolio/blob/master/style-settings.png)                                   
 
